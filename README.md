@@ -33,6 +33,7 @@ screen-light family routines.
 - [SuperColoring Mandalas](https://www.supercoloring.com/coloring-pages/mandala) - Printable mandala coloring pages in many styles.
 - [Red Ted Art](https://www.redtedart.com/) - Paper crafts and simple art projects for kids.
 - [DLTK's Crafts for Kids](https://www.dltk-kids.com/) - Crafts, coloring pages, worksheets, and themed printable activities.
+- [DrawMini Drawing Worksheets](https://drawmini.com/worksheets/) - Free wordless step by step drawing worksheets with coloring pages and QR codes to the same lesson online.
 
 ## Gentle Movement
 
